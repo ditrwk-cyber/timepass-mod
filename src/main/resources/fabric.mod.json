@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "timepass",
+	"version": "${version}",
+	"name": "Time Pass",
+	"description": "While you're offline, the world's clock keeps ticking. When you load back in, the in-game time jumps forward by however long you were gone.",
+	"authors": ["DT"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.dt.timepass.TimePassMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
